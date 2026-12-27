@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Анкета организатора соревнований для спонсорского сотрудничества с SOLO.">
+  <title>Спонсорство и сотрудничество — анкета организатора | SOLO</title>
+  <link rel="icon" type="image/svg+xml" href="https://solorussia.com/dist/img/favicon.svg">
+  <link rel="apple-touch-icon" href="https://solorussia.com/dist/img/favicon.svg">
+  <base id="site-base" href="/coop/">
+  <script>
+    if (location.protocol === "file:") {
+      document.getElementById("site-base").href = "./";
+    }
+  </script>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="vendor/coop-reveal.css">
+  <link rel="stylesheet" href="coop-layout.css">
+  <link rel="stylesheet" href="cooperation.css">
+</head>
+<body class="coop">
+  <a class="coop__skip" href="#main">К содержанию</a>
+
+  <header class="coop__header">
+    <div class="coop__header-inner">
+      <a href="./" class="coop__logo">
+        <img src="https://solorussia.com/dist/img/logo.svg" alt="SOLO">
+      </a>
+      <div class="coop__header-actions">
+        <a href="https://solorussia.com/" class="coop__nav-cta" target="_blank" rel="noopener noreferrer">Магазин</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="coop__section coop__section--hero">
+      <div class="coop__hero-glow" aria-hidden="true"></div>
+      <div class="coop__wrap coop__intro-panel reveal">
+        <p class="coop__eyebrow">Для организаторов</p>
+        <h1 class="coop__h1 coop__h1--cooperation">Спонсорство<br>и&nbsp;сотрудничество с&nbsp;SOLO</h1>
+        <p class="coop__p">
+          Одним из&nbsp;направлений деятельности SOLO является поддержка соревнований. Мы открыты к&nbsp;сотрудничеству с&nbsp;организаторами турниров различного масштаба и&nbsp;уровня проведения.
+        </p>
+        <p class="coop__p">
+          Мы стремимся выстраивать долгосрочные партнёрские отношения, основанные на&nbsp;взаимной заинтересованности. Для нас важно, чтобы спонсорская поддержка помогала организаторам развивать свои турниры и&nbsp;способствовала развитию бренда SOLO.
+        </p>
+        <p class="coop__p">
+          Если вы заинтересованы в&nbsp;сотрудничестве с&nbsp;нами, предлагаем заполнить анкету. Она поможет нам познакомиться с&nbsp;вами, узнать больше о&nbsp;ваших соревнованиях и&nbsp;определить подходящий формат спонсорской поддержки.
+        </p>
+        <p class="coop__p coop__mt">
+          Просим заполнять анкету исходя из&nbsp;реальных возможностей. Если детали ещё не&nbsp;определены, укажите предварительные данные или ориентируйтесь на&nbsp;опыт прошлых соревнований.
+        </p>
+        <p class="coop__intro-cta">
+          <a class="coop__nav-cta" href="#anketa">Заполнить анкету</a>
+        </p>
+      </div>
+      <div class="coop__waves" aria-hidden="true"></div>
+    </section>
+
+    <section class="coop__section coop__section--soft coop__section--form reveal" id="anketa">
+      <div class="coop__wrap">
+        <form class="coop-form" id="cooperationForm" novalidate>
+          <div class="coop-form__progress" id="coopFormScrollAnchor" aria-live="polite">
+            <div class="coop-form__progress-meta">
+              <span id="coopFormProgressLabel">Шаг 1 из 11 — Организатор</span>
+            </div>
+            <div class="coop-form__progress-bar" role="progressbar" aria-valuemin="1" aria-valuemax="11" aria-valuenow="1">
+              <span class="coop-form__progress-fill" id="coopFormProgressFill" style="width: 9.09%"></span>
+            </div>
+          </div>
+
+          <!-- Шаг 1 -->
+          <div class="coop-form__step is-active" data-step="1">
+            <h2 class="coop-form__step-title">1. Информация об организаторе</h2>
+            <p class="coop-form__step-lead">Контактные данные и&nbsp;опыт организации соревнований.</p>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="orgName">Название клуба, федерации или организации</label>
+              <input class="coop-form__input" type="text" id="orgName" name="orgName" autocomplete="organization">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="organizerName">ФИО организатора турнира</label>
+              <input class="coop-form__input" type="text" id="organizerName" name="organizerName" autocomplete="name">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="orgSinceYear">С какого года организация проводит соревнования?</label>
+              <input class="coop-form__input" type="number" id="orgSinceYear" name="orgSinceYear" min="1950" max="2100" inputmode="numeric">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="orgExperience">Опыт организации соревнований</label>
+              <p class="coop-form__hint">Количество турниров, масштаб, наиболее значимые мероприятия.</p>
+              <textarea class="coop-form__textarea" id="orgExperience" name="orgExperience" rows="4"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="orgLinks">Ссылки на сайт и&nbsp;социальные сети организации</label>
+              <textarea class="coop-form__textarea" id="orgLinks" name="orgLinks" rows="3"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="organizerPhone">Телефон</label>
+              <input class="coop-form__input" type="tel" id="organizerPhone" name="organizerPhone" autocomplete="tel">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="organizerMessengers">Контакты в&nbsp;мессенджерах</label>
+              <input class="coop-form__input" type="text" id="organizerMessengers" name="organizerMessengers" placeholder="Telegram, WhatsApp и т.д.">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="organizerEmail">Электронная почта</label>
+              <input class="coop-form__input" type="email" id="organizerEmail" name="organizerEmail" autocomplete="email">
+            </div>
+          </div>
+
+          <!-- Шаг 2 -->
+          <div class="coop-form__step" data-step="2" hidden>
+            <h2 class="coop-form__step-title">2. Информация о&nbsp;ближайшем турнире</h2>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="tournamentName">Название турнира</label>
+              <input class="coop-form__input" type="text" id="tournamentName" name="tournamentName">
+            </div>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Вид гимнастики</legend>
+              <div class="coop-form__options coop-form__options--cols">
+                <label class="coop-form__radio"><input type="radio" name="gymType" value="rhythmic"> Художественная</label>
+                <label class="coop-form__radio"><input type="radio" name="gymType" value="aesthetic"> Эстетическая</label>
+                <label class="coop-form__radio"><input type="radio" name="gymType" value="other" id="gymTypeOther"> Другое</label>
+              </div>
+              <div class="coop-form__fieldset" data-gym-other hidden>
+                <label class="coop-form__legend" for="gymTypeOtherText">Уточните вид</label>
+                <input class="coop-form__input" type="text" id="gymTypeOtherText" name="gymTypeOtherText">
+              </div>
+            </fieldset>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="tournamentDates">Даты проведения</label>
+              <p class="coop-form__hint">Если точные даты не определены — укажите предполагаемый месяц.</p>
+              <input class="coop-form__input" type="text" id="tournamentDates" name="tournamentDates">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="competitionDays">Количество соревновательных дней</label>
+              <input class="coop-form__input" type="number" id="competitionDays" name="competitionDays" min="1" max="30" inputmode="numeric">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="tournamentLocation">Место проведения (регион, город)</label>
+              <input class="coop-form__input" type="text" id="tournamentLocation" name="tournamentLocation">
+            </div>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Масштаб соревнований</legend>
+              <div class="coop-form__options coop-form__options--cols">
+                <label class="coop-form__radio"><input type="radio" name="tournamentScale" value="regional"> Региональные</label>
+                <label class="coop-form__radio"><input type="radio" name="tournamentScale" value="club"> Клубные</label>
+                <label class="coop-form__radio"><input type="radio" name="tournamentScale" value="national"> Всероссийские</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Формат соревнований</legend>
+              <div class="coop-form__options coop-form__options--cols">
+                <label class="coop-form__radio"><input type="radio" name="tournamentFormat" value="official"> Официальный</label>
+                <label class="coop-form__radio"><input type="radio" name="tournamentFormat" value="commercial"> Коммерческий</label>
+                <label class="coop-form__radio"><input type="radio" name="tournamentFormat" value="combined"> Комбинированный</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Включены ли соревнования в&nbsp;официальный календарный план?</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="calendarPlanIncluded" value="yes" id="calendarPlanYes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="calendarPlanIncluded" value="no"> Нет</label>
+                <label class="coop-form__radio"><input type="radio" name="calendarPlanIncluded" value="unknown"> Не определено</label>
+              </div>
+              <div class="coop-form__fieldset" data-calendar-level hidden>
+                <label class="coop-form__legend" for="calendarPlanLevel">Какого уровня?</label>
+                <input class="coop-form__input" type="text" id="calendarPlanLevel" name="calendarPlanLevel">
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Возможность присвоения разрядов и&nbsp;званий</legend>
+              <div class="coop-form__options">
+                <label class="coop-form__radio"><input type="radio" name="ranksAssignment" value="all"> Да, в рамках всего турнира</label>
+                <label class="coop-form__radio"><input type="radio" name="ranksAssignment" value="partial"> Да, в отдельных категориях</label>
+                <label class="coop-form__radio"><input type="radio" name="ranksAssignment" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="ranksDetails">Какие разряды и&nbsp;звания могут быть присвоены?</label>
+              <input class="coop-form__input" type="text" id="ranksDetails" name="ranksDetails">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="participantsCount">Планируемое количество участниц</label>
+              <input class="coop-form__input" type="text" id="participantsCount" name="participantsCount" inputmode="numeric">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="ageCategories">Возрастные категории</label>
+              <textarea class="coop-form__textarea" id="ageCategories" name="ageCategories" rows="2"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="participantsGeography">География участниц (города)</label>
+              <textarea class="coop-form__textarea" id="participantsGeography" name="participantsGeography" rows="2"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="spectatorsCount">Планируемое количество зрителей</label>
+              <input class="coop-form__input" type="text" id="spectatorsCount" name="spectatorsCount">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="notableGuests">Известные гимнастки, тренеры, судьи и&nbsp;гости</label>
+              <textarea class="coop-form__textarea" id="notableGuests" name="notableGuests" rows="3"></textarea>
+            </div>
+          </div>
+
+          <!-- Шаг 3 -->
+          <div class="coop-form__step" data-step="3" hidden>
+            <h2 class="coop-form__step-title">3. Спортивная площадка и&nbsp;техническое оснащение</h2>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="venueName">Название спортивного объекта</label>
+              <input class="coop-form__input" type="text" id="venueName" name="venueName">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="venueAddress">Адрес</label>
+              <input class="coop-form__input" type="text" id="venueAddress" name="venueAddress">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="ceilingHeight">Высота потолков</label>
+              <input class="coop-form__input" type="text" id="ceilingHeight" name="ceilingHeight">
+            </div>
+
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Наличие соревновательного помоста</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="competitionMat" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="competitionMat" value="no"> Нет</label>
+              </div>
+            </fieldset>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="warmupMats">Количество разминочных ковров</label>
+              <input class="coop-form__input" type="number" id="warmupMats" name="warmupMats" min="0" inputmode="numeric">
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="tribuneCapacity">Вместимость зрительных трибун</label>
+              <input class="coop-form__input" type="text" id="tribuneCapacity" name="tribuneCapacity">
+            </div>
+
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">LED-экран</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="ledScreen" value="yes" id="ledScreenYes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="ledScreen" value="no"> Нет</label>
+              </div>
+              <div class="coop-form__fieldset" data-led-details hidden>
+                <label class="coop-form__legend" for="ledScreenDetails">Размеры</label>
+                <input class="coop-form__input" type="text" id="ledScreenDetails" name="ledScreenDetails">
+              </div>
+            </fieldset>
+
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Система электронного судейства</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="electronicJudging" value="yes" id="electronicJudgingYes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="electronicJudging" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset" data-results-display hidden>
+              <legend class="coop-form__legend">Отображение результатов на&nbsp;экране и&nbsp;онлайн</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="resultsDisplay" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="resultsDisplay" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Профессиональный ведущий</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="professionalHost" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="professionalHost" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Стабильный интернет и&nbsp;Wi‑Fi на&nbsp;площадке</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="venueWifi" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="venueWifi" value="no"> Нет</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Шаг 4 -->
+          <div class="coop-form__step" data-step="4" hidden>
+            <h2 class="coop-form__step-title">4. Партнёры и&nbsp;спонсоры</h2>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="partnersRegular">С какими спонсорами и&nbsp;партнёрами вы раньше сотрудничали на&nbsp;постоянной основе?</label>
+              <textarea class="coop-form__textarea" id="partnersRegular" name="partnersRegular" rows="3"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="partnersConfirmed">Какие спонсоры и&nbsp;партнёры уже подтвердили участие в&nbsp;предстоящем турнире?</label>
+              <textarea class="coop-form__textarea" id="partnersConfirmed" name="partnersConfirmed" rows="3"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="partnersPlanned">Каких спонсоров и&nbsp;партнёров вы планируете привлечь?</label>
+              <textarea class="coop-form__textarea" id="partnersPlanned" name="partnersPlanned" rows="3"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="gymnasticsBrands">Есть ли среди них производители или продавцы одежды, предметов и&nbsp;аксессуаров для гимнастики? Если да, укажите бренды.</label>
+              <textarea class="coop-form__textarea" id="gymnasticsBrands" name="gymnasticsBrands" rows="2"></textarea>
+            </div>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Есть ли у вас обязательства перед другими спонсорами или партнёрами, которые могут повлиять на условия сотрудничества с&nbsp;SOLO?</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="soloRestrictions" value="yes" id="soloRestrictionsYes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="soloRestrictions" value="no"> Нет</label>
+              </div>
+              <div class="coop-form__fieldset" data-solo-restrictions-details hidden>
+                <label class="coop-form__legend" for="soloRestrictionsDetails">Опишите</label>
+                <textarea class="coop-form__textarea" id="soloRestrictionsDetails" name="soloRestrictionsDetails" rows="3"></textarea>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Шаг 5 -->
+          <div class="coop-form__step" data-step="5" hidden>
+            <h2 class="coop-form__step-title">5. Запрашиваемая спонсорская поддержка</h2>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="supportRequested">Какую спонсорскую поддержку и&nbsp;в&nbsp;каком объёме вы хотели бы получить от&nbsp;SOLO?</label>
+              <textarea class="coop-form__textarea" id="supportRequested" name="supportRequested" rows="4"></textarea>
+            </div>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="soloStatus">Какой статус вы предлагаете SOLO (спонсор, официальный партнёр, генеральный партнёр, титульный спонсор и&nbsp;т.&nbsp;д.)?</label>
+              <input class="coop-form__input" type="text" id="soloStatus" name="soloStatus">
+            </div>
+          </div>
+
+          <!-- Шаг 6 -->
+          <div class="coop-form__step" data-step="6" hidden>
+            <h2 class="coop-form__step-title">6. Медийное сопровождение</h2>
+
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Наличие контент-менеджера, отвечающего за&nbsp;освещение турнира до&nbsp;его начала и&nbsp;во&nbsp;время проведения</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="contentManager" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="contentManager" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Наличие профессионального фотографа на&nbsp;турнире</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="photographer" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="photographer" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Наличие профессионального видеографа на&nbsp;турнире</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="videographer" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="videographer" value="no"> Нет</label>
+              </div>
+            </fieldset>
+            <div class="coop-form__fieldset coop-form__media-platforms">
+              <p class="coop-form__legend">На каких площадках будет проходить освещение турнира (ссылки)</p>
+              <div id="mediaPlatformRepeats">
+                <div class="coop-form__repeat coop-form__repeat--line">
+                  <input class="coop-form__input" type="text" name="tournamentMediaPlatform_1" autocomplete="off">
+                </div>
+              </div>
+              <button type="button" class="coop-form__add" id="addMediaPlatform">+ Добавить площадку</button>
+              <template id="mediaPlatformTemplate">
+                <div class="coop-form__repeat coop-form__repeat--line">
+                  <input class="coop-form__input" type="text" name="tournamentMediaPlatform_2" autocomplete="off">
+                  <button type="button" class="coop-form__repeat-remove" data-remove-media-platform>Удалить</button>
+                </div>
+              </template>
+            </div>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Прямая трансляция</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="liveStreamIncluded" value="yes" id="liveStreamYes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="liveStreamIncluded" value="no"> Нет</label>
+              </div>
+              <div class="coop-form__fieldset" data-live-stream-details hidden>
+                <label class="coop-form__legend" for="liveStream">Площадка трансляции</label>
+                <input class="coop-form__input" type="text" id="liveStream" name="liveStream">
+              </div>
+            </fieldset>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="mediaCoverage">Освещение в&nbsp;СМИ</label>
+              <textarea class="coop-form__textarea" id="mediaCoverage" name="mediaCoverage" rows="2"></textarea>
+            </div>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Возможность предоставления фото- и&nbsp;видеоматериалов для использования на&nbsp;ресурсах SOLO</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="materialsForSolo" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="materialsForSolo" value="no"> Нет</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Шаг 7 -->
+          <div class="coop-form__step" data-step="7" hidden>
+            <h2 class="coop-form__step-title">7. Рекламные возможности</h2>
+            <p class="coop-form__notice coop-form__notice--info" id="adOptionsIntro">
+              Отметьте, какие возможности для продвижения бренда SOLO вы можете предложить в&nbsp;рамках турнира.<br><br>
+              Кто будет изготавливать, доставлять и&nbsp;размещать рекламные материалы, а&nbsp;также оплачивать эти расходы, мы обсудим отдельно при согласовании условий сотрудничества.
+            </p>
+
+            <fieldset class="coop-form__fieldset" aria-labelledby="adOptionsIntro">
+              <div class="coop-form__options">
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="logo-venue"> Логотип на площадке</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="banners"> Рекламные баннеры</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="led"> Реклама на LED-экранах</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="stream"> Интеграция в трансляцию</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="print"> Логотип на печатной продукции</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="awards"> Логотип на наградной продукции</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="photozone"> Брендирование фотозон</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="host-mention"> Упоминание ведущим</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="social"> Публикации в соцсетях</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="site"> Размещение на сайте турнира</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="giveaways"> Розыгрыши и активности</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="retail"> Выездная торговля</label>
+                <label class="coop-form__check"><input type="checkbox" name="adOptions" value="solo-zone"> Фотозона SOLO</label>
+              </div>
+            </fieldset>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="adOptionsExtra">Другая информация</label>
+              <textarea class="coop-form__textarea" id="adOptionsExtra" name="adOptionsExtra" rows="3"></textarea>
+            </div>
+          </div>
+
+          <!-- Шаг 8 -->
+          <div class="coop-form__step" data-step="8" hidden>
+            <h2 class="coop-form__step-title">8. Отчётность по&nbsp;итогам</h2>
+            <p class="coop-form__step-lead" id="reportReadyIntro">
+              Готовы ли вы по&nbsp;итогам турнира предоставить полный отчёт о&nbsp;выполнении договорённостей с&nbsp;SOLO, включающий следующие материалы:
+            </p>
+            <ul class="coop__list coop-form__hint">
+              <li>фото и&nbsp;видео размещения рекламы SOLO;</li>
+              <li>вручение призов и&nbsp;сертификатов;</li>
+              <li>ссылки на публикации;</li>
+              <li>фактическое число участниц и&nbsp;зрителей;</li>
+              <li>прочие рекламные обязательства.</li>
+            </ul>
+            <fieldset class="coop-form__fieldset" aria-labelledby="reportReadyIntro">
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="reportReady" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="reportReady" value="no"> Нет</label>
+                <label class="coop-form__radio"><input type="radio" name="reportReady" value="discuss"> Обсудим отдельно</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Шаг 9 -->
+          <div class="coop-form__step" data-step="9" hidden>
+            <h2 class="coop-form__step-title">9. Саммит «Спонсор и&nbsp;организатор: принципы успешного партнёрства»</h2>
+            <p class="coop-form__step-lead">
+              12&nbsp;марта 2027 планируем бесплатный саммит на&nbsp;фабрике SOLO в&nbsp;Дмитрове о&nbsp;принципах работы со&nbsp;спонсорами и&nbsp;развитии турниров.
+            </p>
+            <fieldset class="coop-form__fieldset">
+              <legend class="coop-form__legend">Готовы ли вы лично посетить фабрику SOLO и&nbsp;принять участие в&nbsp;саммите?</legend>
+              <div class="coop-form__yn">
+                <label class="coop-form__radio"><input type="radio" name="summitAttendance" value="yes"> Да</label>
+                <label class="coop-form__radio"><input type="radio" name="summitAttendance" value="maybe"> Возможно</label>
+                <label class="coop-form__radio"><input type="radio" name="summitAttendance" value="no"> Нет</label>
+              </div>
+            </fieldset>
+          </div>
+
+          <!-- Шаг 10 -->
+          <div class="coop-form__step" data-step="10" hidden>
+            <h2 class="coop-form__step-title">10. Другие турниры и&nbsp;планы организатора</h2>
+
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="tournamentsPerYear">Количество турниров, проводимых ежегодно.</label>
+              <input class="coop-form__input" type="number" id="tournamentsPerYear" name="tournamentsPerYear" min="0" inputmode="numeric">
+            </div>
+            <p class="coop-form__hint">Календарный план до конца 2027 года — по каждому турниру:</p>
+
+            <div id="tournamentRepeats">
+              <div class="coop-form__repeat">
+                <div class="coop-form__repeat-head">
+                  <span>Турнир <span data-repeat-index>1</span></span>
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Название</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentName_1">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Предполагаемые даты</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentDates_1">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Планируемое количество участниц</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentParticipants_1">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">География участниц</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentGeography_1">
+                </div>
+              </div>
+            </div>
+            <button type="button" class="coop-form__add" id="addTournamentBlock">+ Добавить ещё турнир</button>
+
+            <template id="tournamentRepeatTemplate">
+              <div class="coop-form__repeat">
+                <div class="coop-form__repeat-head">
+                  <span>Турнир <span data-repeat-index>2</span></span>
+                  <button type="button" class="coop-form__repeat-remove" data-remove-repeat>Удалить</button>
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Название</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentName_2">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Предполагаемые даты</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentDates_2">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">Планируемое количество участниц</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentParticipants_2">
+                </div>
+                <div class="coop-form__fieldset">
+                  <label class="coop-form__legend">География участниц</label>
+                  <input class="coop-form__input" type="text" name="plannedTournamentGeography_2">
+                </div>
+              </div>
+            </template>
+          </div>
+
+          <!-- Шаг 11 -->
+          <div class="coop-form__step" data-step="11" hidden>
+            <h2 class="coop-form__step-title">11. Дополнительная информация, которую вы&nbsp;хотите сообщить</h2>
+            <p class="coop-form__step-lead">Любые уточнения, пожелания или комментарии свободной формы.</p>
+            <div class="coop-form__fieldset">
+              <label class="coop-form__legend" for="additionalInfo">Ваш комментарий</label>
+              <textarea class="coop-form__textarea" id="additionalInfo" name="additionalInfo" rows="6"></textarea>
+            </div>
+
+            <div class="coop-form__fieldset coop-form__consent">
+              <label class="coop-form__check">
+                <input type="checkbox" id="consent" name="consent">
+                Согласен(на) на&nbsp;обработку персональных данных в&nbsp;целях рассмотрения заявки.
+              </label>
+            </div>
+
+            <p class="coop-form__hp">
+              <label for="website">Сайт (не заполняйте)</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </p>
+
+            <div class="coop-form__step-submit">
+              <button type="submit" class="coop-form__btn coop-form__btn--primary" data-action="submit">Отправить анкету</button>
+            </div>
+          </div>
+
+          <div class="coop-form__nav">
+            <button type="button" class="coop-form__btn coop-form__btn--ghost" data-action="back" hidden>Назад</button>
+            <button type="button" class="coop-form__btn coop-form__btn--ghost" data-action="download-pdf">Скачать PDF (тест)</button>
+            <button type="button" class="coop-form__btn coop-form__btn--primary" data-action="next">Далее</button>
+          </div>
+
+          <p class="coop-form__notice coop-form__notice--success" id="coopFormSuccess" hidden role="status">
+            Спасибо! Анкета отправлена.
+          </p>
+          <p class="coop-form__notice coop-form__notice--stub" id="coopFormStub" hidden>
+            PDF сформирован. Адрес сервера ещё не подключён — для проверки используйте «Скачать PDF».
+          </p>
+          <p class="coop-form__notice coop-form__notice--info" id="coopFormError" hidden role="alert"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="coop__footer">
+    <div class="coop__wrap">
+      <a href="./"><img src="https://solorussia.com/dist/img/logo.svg" alt="SOLO" width="100" height="32"></a>
+    </div>
+  </footer>
+
+  <script src="vendor/coop-reveal.js"></script>
+  <script src="vendor/pdfmake/pdfmake.min.js"></script>
+  <script src="vendor/pdfmake/vfs_fonts.js"></script>
+  <script src="cooperation-api.js"></script>
+  <script src="cooperation-form-data.js"></script>
+  <script src="cooperation-pdf.js"></script>
+  <script src="cooperation-submit.js"></script>
+  <script src="cooperation.js"></script>
+</body>
+</html>

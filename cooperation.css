@@ -1,0 +1,485 @@
+/* Анкета организатора — дополнения к coop-layout.css (изолированный комплект для /cooperation/) */
+
+.coop__h1--cooperation {
+  font-size: clamp(1.65rem, 3.2vw + 0.35rem, 2.65rem);
+  line-height: 1.15;
+}
+
+.coop__intro-cta {
+  margin-top: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1;
+}
+
+body.coop .coop__nav-cta {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Как «Магазин» в шапке: те же padding/em и компактная строка (без увеличенной высоты intro) */
+.coop__intro-cta .coop__nav-cta {
+  display: inline;
+  line-height: 1.2;
+  vertical-align: baseline;
+  padding: 0.55em 1.15em;
+}
+
+#anketa,
+#coopFormScrollAnchor {
+  scroll-margin-top: calc(88px + 1rem);
+}
+
+.coop__section--form {
+  padding-top: calc(88px + clamp(1.5rem, 4vw, 2.5rem));
+  padding-bottom: clamp(3rem, 8vw, 5rem);
+}
+
+.coop-form {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.coop-form__progress {
+  margin: 0 0 clamp(1.5rem, 4vw, 2rem);
+}
+
+.coop-form__progress-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.65rem;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.coop-form__progress-bar {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.coop-form__progress-fill {
+  display: block;
+  height: 100%;
+  width: 0%;
+  border-radius: inherit;
+  background: var(--red);
+  transition: width 0.35s var(--ease);
+}
+
+.coop-form__step {
+  display: none;
+  animation: coopFormIn 0.4s var(--ease);
+}
+
+.coop-form__step.is-active {
+  display: block;
+}
+
+@keyframes coopFormIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.coop-form__step-title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.coop-form__step-lead {
+  margin: 0 0 clamp(1.25rem, 3vw, 1.75rem);
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.coop-form__fieldset {
+  margin: 0 0 1.35rem;
+  padding: 0;
+  border: 0;
+}
+
+.coop-form__legend {
+  display: block;
+  width: 100%;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* Уточняющее поле сразу после Да/Нет или списка опций внутри одного блока */
+.coop-form__fieldset > .coop-form__yn + *,
+.coop-form__fieldset > .coop-form__options + * {
+  margin-top: 1rem;
+}
+
+.coop-form__fieldset > .coop-form__yn + .coop-form__fieldset,
+.coop-form__fieldset > .coop-form__options + .coop-form__fieldset {
+  margin-top: 1.1rem;
+}
+
+.coop-form__hint {
+  margin: -0.25rem 0 0.5rem;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.coop-form__input,
+.coop-form__textarea,
+.coop-form__select {
+  width: 100%;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  font: inherit;
+  color: var(--text);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.coop-form__textarea {
+  min-height: 5.5rem;
+  resize: vertical;
+}
+
+.coop-form__input:focus,
+.coop-form__textarea:focus,
+.coop-form__select:focus {
+  outline: none;
+  border-color: rgba(254, 81, 73, 0.45);
+  box-shadow: 0 0 0 3px var(--red-soft);
+}
+
+.coop-form__input--invalid,
+.coop-form__textarea--invalid {
+  border-color: var(--red);
+}
+
+.coop-form__options {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.coop-form__options--cols {
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+}
+
+.coop-form__check,
+.coop-form__radio {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1.4;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.coop-form__check:has(:checked),
+.coop-form__radio:has(:checked) {
+  border-color: rgba(254, 81, 73, 0.35);
+  background: var(--red-soft);
+}
+
+.coop-form__check input,
+.coop-form__radio input {
+  margin: 0.2em 0 0;
+  flex-shrink: 0;
+  accent-color: var(--red);
+}
+
+.coop-form__yn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.coop-form__yn .coop-form__radio {
+  flex: 1 1 auto;
+  min-width: 6.5rem;
+}
+
+.coop-form__step-submit {
+  margin-top: clamp(1.25rem, 3vw, 1.75rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.coop-form__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: clamp(1.5rem, 4vw, 2rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.coop-form__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.65em 1.35em;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, opacity 0.2s;
+}
+
+.coop-form__btn--primary {
+  background: var(--red);
+  color: #fff;
+}
+
+.coop-form__btn--primary:hover:not(:disabled) {
+  background: var(--red-hover);
+}
+
+.coop-form__btn--ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.coop-form__btn--ghost:hover:not(:disabled) {
+  color: var(--text);
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+.coop-form__btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.coop-form__add {
+  margin: 0.5rem 0 1rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--red);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.coop-form__add:hover {
+  color: var(--red-hover);
+}
+
+.coop-form__repeat {
+  padding: 1.15rem;
+  margin-bottom: 1rem;
+  border-radius: var(--radius);
+  border: 1px dashed rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.coop-form__repeat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.coop-form__repeat-remove {
+  padding: 0.25em 0.5em;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.coop-form__repeat-remove:hover {
+  color: var(--red);
+}
+
+.coop-form__media-platforms .coop-form__repeat--line {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0 0 0.5rem;
+  border: none;
+  background: none;
+}
+
+.coop-form__media-platforms .coop-form__repeat--line .coop-form__input {
+  flex: 1;
+  min-width: 0;
+}
+
+.coop-form__media-platforms .coop-form__add {
+  margin-top: 0.35rem;
+}
+
+.coop-form__notice {
+  margin: 0.75rem 0 0;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.coop-form__notice--info {
+  background: var(--red-soft);
+  color: var(--text);
+}
+
+.coop-form__notice--success {
+  background: rgba(46, 125, 50, 0.1);
+  color: #1b5e20;
+}
+
+.coop-form__notice--stub {
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--muted);
+}
+
+.coop-form__hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.coop-form__consent {
+  margin-top: 1rem;
+}
+
+.coop__intro-panel {
+  max-width: 44rem;
+  margin-inline: auto;
+}
+
+.coop__intro-panel .coop__p {
+  font-size: inherit;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.coop__intro-panel .coop__p + .coop__p {
+  margin-top: 0.85rem;
+}
+
+.coop__header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Без бургер-меню: «Магазин» всегда в шапке */
+.coop__burger,
+.coop__mobile {
+  display: none !important;
+}
+
+.coop__lang-ui {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coop__lang-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.coop__lang-select {
+  margin: 0;
+  min-width: 4.25rem;
+  padding: 0.52em 2.1em 0.52em 0.9em;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%235c5c5c' d='M3 4.5 6 8l3-3.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65em center;
+  background-size: 12px 12px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text);
+  cursor: pointer;
+  appearance: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.coop__lang-select:hover {
+  border-color: rgba(0, 0, 0, 0.16);
+}
+
+.coop__lang-select:focus {
+  outline: none;
+}
+
+.coop__lang-select:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+.coop__mobile .coop__lang-ui {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .coop-form__nav {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .coop-form__btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coop-form__step.is-active {
+    animation: none;
+  }
+
+  .coop-form__progress-fill {
+    transition: none;
+  }
+}
